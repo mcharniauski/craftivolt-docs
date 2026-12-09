@@ -38,133 +38,129 @@
     <span aria-current="page">Profit Studio</span>
   </nav>
   <header class="product-heading">
-    <p class="kicker">Product guide</p>
-    <h1>Profit Studio</h1>
-    <p class="pill">Workbook v1.1 rev2</p>
+    <div class="product-title-line">
+      <h1>Profit Studio</h1>
+      <p class="product-version">Workbook v1.1 rev2</p>
+    </div>
     <p class="lead">Pricing, profit and discount decisions for small product businesses.</p>
   </header>
   <div class="doc-grid">
-    <nav class="toc" aria-label="On this page">
+    <nav class="toc desktop-toc" aria-label="On this page">
       <strong>On this page</strong>
-      <ol><li><a href="#overview">What Profit Studio does</a></li>
-<li><a href="#quick-start">Quick Start</a></li>
-<li><a href="#pricing">Pricing</a></li>
-<li><a href="#catalog">Catalog</a></li>
-<li><a href="#scenarios">Scenarios</a></li>
-<li><a href="#pricing-decision">Pricing Decision Simulator</a></li>
-<li><a href="#discount-safety">Discount Safety</a></li>
-<li><a href="#troubleshooting">Common mistakes and fixes</a></li>
-<li><a href="#compatibility">Compatibility and verification</a></li>
+      <ol><li><a href="#quick-start">Quick Start</a></li>
+<li><a href="#overview">Pick a decision to test</a></li>
+<li><a href="#pricing">How much should I charge?</a></li>
+<li><a href="#catalog">Which products make me the most money?</a></li>
+<li><a href="#scenarios">What if my sales change?</a></li>
+<li><a href="#pricing-decision">Should I raise my prices?</a></li>
+<li><a href="#discount-safety">How much can I safely discount?</a></li>
+<li><a href="#troubleshooting">If something looks wrong</a></li>
+<li><a href="#compatibility">Compatibility</a></li>
 <li><a href="#faq">FAQ</a></li></ol>
     </nav>
-    <article><section id="overview" aria-labelledby="overview-title">
-<h2 id="overview-title">What Profit Studio does</h2>
-<p>Profit Studio is a spreadsheet toolkit for makers and small product businesses. It helps you turn production costs, fees and planned sales into a list price, then test what would happen if you changed that price or ran a sale.</p>
-<dl>
-<dt><a href="#pricing">Pricing</a></dt><dd>Work out unit costs, three different price thresholds, monthly profit and break-even volume for one product.</dd>
-<dt><a href="#catalog">Catalog</a></dt><dd>Compare up to 40 products using independent unit costs and sales assumptions.</dd>
-<dt><a href="#scenarios">Scenarios</a></dt><dd>Compare five list prices against five monthly sales volumes, keeping the rest of the model fixed.</dd>
-<dt><a href="#pricing-decision">Pricing Decision Simulator</a></dt><dd>See how a new price affects monthly profit and the sales needed to match your current result.</dd>
-<dt><a href="#discount-safety">Discount Safety</a></dt><dd>Compare a promotion with your usual plan and calculate separate discount limits for operating break-even and contribution margin.</dd>
-</dl>
-<p>The screenshots and numbers below use the included fictional worked example in USD. They show workbook outputs, not market estimates or guaranteed sales.</p>
-</section>
-<section id="quick-start" aria-labelledby="quick-start-title">
+    <article><section id="quick-start" aria-labelledby="quick-start-title">
 <h2 id="quick-start-title">Quick Start</h2>
-<ol>
-<li><strong>Open the worked example first.</strong> If you bought the workbook, download the ZIP from Etsy in a browser and extract it. Keep a clean copy of the blank workbook. See <a href="#compatibility">Compatibility</a> for Excel and Google Sheets.</li>
-<li><strong>Start on Pricing.</strong> The blue cells are editable. Set one currency label and complete all numeric fields. Use <code>0</code> for a cost or rate that does not apply. Enter percentages as <code>12%</code>, not <code>12</code>.</li>
-<li><strong>Check the baseline.</strong> Enter your current list price before discount and a realistic monthly sales volume. Confirm that the input check looks good before reading the results.</li>
-<li><strong>Test one change at a time.</strong> Enter a proposed list price in the Pricing Decision Simulator, or a proposed total discount in Discount Safety. Start with the <a href="#pricing-decision">worked price example</a> or the <a href="#discount-safety">worked promotion</a> below.</li>
-<li><strong>Read the threshold before deciding.</strong> Compare the required volume with what you realistically expect to sell. The workbook calculates how many units you would need; it cannot tell you whether customers will buy them.</li>
+<ol class="quick-steps">
+<li><strong>Open the worked example.</strong> If you bought Profit Studio, download the ZIP from Etsy in a browser and unzip it. Keep the blank workbook for your own figures.</li>
+<li><strong>Fill in the blue cells on Pricing.</strong> Enter your costs, current price before discount and expected monthly sales. Use <code>0</code> for unused costs and <code>12%</code>, not <code>12</code>, for a 12% fee.</li>
+<li><strong>Try one change.</strong> On <a href="#pricing-decision">Pricing Decision Simulator</a>, enter <strong>$21</strong> in the worked example. Compare monthly profit first, then see how many sales you’d need to keep your old profit.</li>
 </ol>
-<figure><a href="../../assets/profit-studio/start-here.png"><img src="../../assets/profit-studio/start-here.png" width="851" height="1447" loading="lazy" decoding="async" alt="Start Here worksheet with the workbook overview, edit-cell color key, model assumptions and notes about the decision tools."></a><figcaption>Start Here, from the actual worked example rendered in Calc. Click or tap the image to open it at full size.</figcaption></figure>
+<details><summary>Where do I start in the workbook?</summary><p>Open the Start Here tab for the blue-cell key. Use one currency for every input and check the workbook’s input status before reading the results.</p><figure><a href="../../assets/profit-studio/start-here.png"><img src="../../assets/profit-studio/start-here.png" width="851" height="1447" loading="lazy" decoding="async" alt="Start Here worksheet with the workbook overview, edit-cell color key, model assumptions and notes about the decision tools."></a><figcaption>Start Here · Tap or click to enlarge</figcaption></figure></details>
+</section>
+<details class="toc mobile-toc"><summary>On this page</summary><nav aria-label="On this page"><ol><li><a href="#quick-start">Quick Start</a></li>
+<li><a href="#overview">Pick a decision to test</a></li>
+<li><a href="#pricing">How much should I charge?</a></li>
+<li><a href="#catalog">Which products make me the most money?</a></li>
+<li><a href="#scenarios">What if my sales change?</a></li>
+<li><a href="#pricing-decision">Should I raise my prices?</a></li>
+<li><a href="#discount-safety">How much can I safely discount?</a></li>
+<li><a href="#troubleshooting">If something looks wrong</a></li>
+<li><a href="#compatibility">Compatibility</a></li>
+<li><a href="#faq">FAQ</a></li></ol></nav></details>
+<section id="overview" aria-labelledby="overview-title">
+<h2 id="overview-title">Pick a decision to test</h2>
+<p>Use Profit Studio to set a price, compare what your products earn or check a sale before you run it.</p>
+<p>The examples use fictional products and US dollars. The workbook shows what would happen <em>if</em> you sell that many units. It doesn’t predict demand.</p>
 </section>
 <section id="pricing" aria-labelledby="pricing-title">
-<h2 id="pricing-title">Pricing: turn costs into a workable price</h2>
-<p>Enter sellable units per batch, materials, packaging, other variable costs and labor. Enter labor as minutes per batch and an hourly rate. The workbook divides total production cost by sellable units, then adds your shipping cost and flat selling fee per sold unit. If a flat fee applies per order, divide it by the typical units per order before entering it here.</p>
-<p>The percentage fee is applied to <strong>discounted item revenue</strong>, not the undiscounted list price. Contribution per unit is what is left after unit costs and variable selling fees. Contribution margin divides that figure by discounted item revenue. Monthly operating result takes total monthly contribution and subtracts monthly fixed overhead.</p>
-<h3>Three price thresholds, three different questions</h3>
-<ul>
-<li><strong>Minimum price excluding fixed costs:</strong> covers unit costs only. It does not pay monthly overhead.</li>
-<li><strong>Break-even price at planned sales:</strong> also covers monthly overhead when the planned volume is reached. If planned volume is zero, this price is undefined.</li>
-<li><strong>Target contribution margin price:</strong> aims for your contribution margin before monthly overhead. Hitting this target does not by itself guarantee positive monthly profit.</li>
-</ul>
-<p>The three price quotes round up to cents. The model uses unrounded values in calculations; multiplying the rounded unit contribution displayed on screen may give a slightly different result.</p>
-<h3>Worked example: a batch of ceramic mugs</h3>
-<p>12 sellable units cost $90 to produce ($36 materials, $12 packaging, $6 other and 90 minutes of labor at $24/hour). Add $1.25 in seller-paid shipping and $0.40 in flat selling fees per unit: total unit cost before percentage fees is <strong>$9.15</strong>.</p>
-<p>At an $18 list price, a 10% discount, a 12% fee, 80 monthly sales and $120 overhead, the workbook shows <strong>$288.48 monthly profit</strong> and <strong>24 units</strong> to break even. The price thresholds are <strong>$11.56</strong> for unit costs only, <strong>$13.45</strong> for monthly break-even at 80 sales and <strong>$19.19</strong> for a 35% contribution margin.</p>
-<figure><a href="../../assets/profit-studio/pricing.png"><img src="../../assets/profit-studio/pricing.png" width="1737" height="1431" loading="lazy" decoding="async" alt="Pricing worksheet showing the worked example blue batch and selling inputs, monthly operating result and price thresholds."></a><figcaption>Pricing, from the actual worked example rendered in Calc. Click or tap the image to open it at full size.</figcaption></figure>
+<h2 id="pricing-title">How much should I charge?</h2>
+<p class="tab-label">Workbook tab: Pricing</p>
+<p>Find a price that covers what you spend making and selling a product.</p>
+<p><strong>Enter:</strong> Batch size, materials, packaging, labour, shipping you pay, selling fees, your price and expected monthly sales. Include monthly overhead such as rent.</p>
+<p><strong>You’ll see:</strong> What each item costs, how much you could make in a month and how many sales would cover your costs.</p>
+<div class="worked-result"><h3>Example: ceramic mugs</h3><dl class="result-grid"><div><dt>Cost per mug before % fee</dt><dd>$9.15</dd></div><div><dt>Monthly profit at $18 and 80 sales</dt><dd>$288.48</dd></div><div><dt>Sales to cover all costs</dt><dd>24 units</dd></div></dl><p>Those 80 sales start from an $18 list price, with 10% off, a 12% fee and $120 in monthly overhead. The 24-sale number is the point where you stop losing money, not a sales target.</p></div>
+<p><strong>Which price should you look at?</strong> If you only cover what each item costs, there’s nothing left for rent or other monthly bills. Look at the price that covers all costs at your planned sales. Use the separate percentage goal if you want to keep a certain share of each sale.</p>
+<figure><a href="../../assets/profit-studio/pricing.png"><img src="../../assets/profit-studio/pricing.png" width="1737" height="1431" loading="lazy" decoding="async" alt="Pricing worksheet showing the worked example blue batch and selling inputs, monthly operating result and price thresholds."></a><figcaption>Pricing · Tap or click to enlarge</figcaption></figure>
+<details><summary>Which of the three suggested prices should I use?</summary><ul><li><strong>$11.56</strong> covers the cost of making and selling one mug, but not monthly overhead.</li>
+<li><strong>$13.45</strong> also covers the $120 monthly overhead if you sell 80 mugs. At zero planned sales there’s no such price.</li>
+<li><strong>$19.19</strong> leaves 35% of the discounted selling price after unit costs and fees, but before overhead. It does not by itself guarantee monthly profit.</li></ul>
+<p>These price quotes round up to cents. The workbook uses unrounded values to do the maths, so multiplying a rounded figure on screen can give a slightly different result.</p></details><details><summary>What’s included in the cost and profit?</summary><p>The mug batch makes 12 sellable units for $90: $36 materials, $12 packaging, $6 other costs and 90 minutes of work at $24/hour. Shipping you pay ($1.25) and a flat selling fee ($0.40) are added per unit. For a fee per order, divide by the number of items you typically sell per order.</p>
+<p>In this example, the list price is $18, the discount 10%, the percentage fee 12% and overhead $120. The percentage fee applies after the discount. The amount left after unit costs and selling fees is called <em>contribution</em>. The percentage of discounted item revenue you keep at this step is the <em>contribution margin</em>. Monthly profit subtracts overhead from the month’s total contribution.</p></details>
 </section>
 <section id="catalog" aria-labelledby="catalog-title">
-<h2 id="catalog-title">Catalog: compare products side by side</h2>
-<p>Add a product or SKU in each row, then fill eight numeric inputs: production cost per unit, shipping per unit, fixed selling fee per unit, percentage fee, discount, target margin, list price and monthly units. Enter unit costs here, not full batch totals. The sheet calculates the actual selling price, contribution per unit, margin, target list price and monthly contribution for each valid row.</p>
-<p>Incomplete rows are excluded. Read the Status column before trusting a row. A target margin that cannot be reached may suppress the target price without excluding an otherwise valid current-price row. The monthly overhead linked from Pricing is subtracted <strong>once</strong> from the entire catalog, not from every product.</p>
-<h3>Worked example: the three products together</h3>
-<p>At 80 mugs, 45 tote bags and 30 art prints per month, the demo totals <strong>155 units</strong>, <strong>$772.31</strong> in monthly contribution before fixed costs and <strong>$652.31</strong> in monthly operating profit after the single $120 overhead charge. Values are rounded for display.</p>
-<figure><a href="../../assets/profit-studio/catalog.png"><img src="../../assets/profit-studio/catalog.png" width="1836" height="414" loading="lazy" decoding="async" alt="Catalog worksheet with three fictional entries: Ceramic mug, Tote bag and Art print, followed by their calculated margins and contributions."></a><figcaption>Catalog, cropped to its three populated sample rows. This is the actual workbook rendered in Calc. Click or tap the image to open it at full size.</figcaption></figure>
+<h2 id="catalog-title">Which products make me the most money?</h2>
+<p class="tab-label">Workbook tab: Catalog</p>
+<p>Compare the money each product brings in at the volume you actually expect to sell.</p>
+<p><strong>Enter:</strong> One row per product: unit costs (not batch totals), fees, discount, target margin, list price and monthly sales.</p>
+<p><strong>You’ll see:</strong> What each product brings in after costs that change with each sale, and what the whole catalogue earns after overhead.</p>
+<div class="worked-result"><h3>Example: mugs, tote bags and art prints</h3><dl class="result-grid"><div><dt>Sales across all three</dt><dd>155 units</dd></div><div><dt>Combined monthly profit</dt><dd>$652.31</dd></div></dl><p>The demo uses 80 mugs, 45 totes and 30 prints. The catalogue total subtracts the shop’s $120 overhead once. Treat the number on each product row as what that product brings in before shared bills.</p></div>
+<p><strong>Compare both sales and earnings.</strong> A product can earn less on each order but bring in more over the month because it sells more often. Check the Status column before comparing rows; an incomplete row is left out.</p>
+<figure><a href="../../assets/profit-studio/catalog.png"><img src="../../assets/profit-studio/catalog.png" width="1836" height="414" loading="lazy" decoding="async" alt="Catalog worksheet with three fictional entries: Ceramic mug, Tote bag and Art print, followed by their calculated margins and contributions."></a><figcaption>Catalog · Tap or click to enlarge</figcaption></figure>
+<details><summary>Why is a row missing, or its target price blank?</summary><p>Enter a product name or SKU and fill all eight numeric cells: production cost, shipping and flat selling fee per unit, percentage fee, discount, target margin, list price and monthly units. Check the Status column. An incomplete row is excluded. An impossible margin target can leave the target price blank without excluding a valid current price.</p>
+<p>The demo uses 80 mugs, 45 totes and 30 prints. They bring in $772.31 before fixed overhead. The $120 from Pricing is subtracted once for the whole catalogue, not from each product.</p></details>
 </section>
 <section id="scenarios" aria-labelledby="scenarios-title">
-<h2 id="scenarios-title">Scenarios: compare price and volume together</h2>
-<p>Enter up to five pre-discount list prices along the top and five monthly unit counts down the left in the blue input cells. Each intersection is a projected monthly operating result. The grid uses the same unit costs, rates, discount and overhead from Pricing at every intersection. It does not model price-dependent demand or volume discounts from suppliers.</p>
-<h3>Worked example: what if you sell fewer units?</h3>
-<p>At <strong>$21 and 60 sales</strong>, the example shows <strong>$328.92</strong> monthly profit. That is more than the <strong>$288.48</strong> at $18 and 80 sales. A <strong>$12 list price</strong> at 20 sales yields a <strong>$112.92 loss</strong>; red results call attention to losses, not missing data.</p>
-<figure><a href="../../assets/profit-studio/scenarios.png"><img src="../../assets/profit-studio/scenarios.png" width="1655" height="1448" loading="lazy" decoding="async" alt="Monthly Scenarios worksheet showing a five-by-five grid of prices and volumes, with losses highlighted in red."></a><figcaption>Scenarios, from the actual worked example rendered in Calc. Click or tap the image to open it at full size.</figcaption></figure>
+<h2 id="scenarios-title">What if my sales change?</h2>
+<p class="tab-label">Workbook tab: Scenarios</p>
+<p>See whether a slower month still works at different prices.</p>
+<p><strong>Enter:</strong> Up to five prices before discount across the top and five monthly sales numbers down the left.</p>
+<p><strong>You’ll see:</strong> Estimated monthly profit or loss for each combination. Red numbers are losses.</p>
+<div class="worked-result"><h3>Example: a higher price and fewer sales</h3><dl class="result-grid"><div><dt>$18 × 80 sales</dt><dd>$288.48</dd></div><div><dt>$21 × 60 sales</dt><dd>$328.92</dd></div></dl><p>The example keeps the same costs, fees, discount and overhead in every square. The higher price still earns more at 60 sales, but the grid doesn’t tell you whether 60 sales are likely.</p></div>
+<p><strong>Start with a slow month.</strong> Find a sales level you can live with and read across that row to compare prices. A red result means those sales and that price would leave some costs unpaid.</p>
+<figure><a href="../../assets/profit-studio/scenarios.png"><img src="../../assets/profit-studio/scenarios.png" width="1655" height="1448" loading="lazy" decoding="async" alt="Monthly Scenarios worksheet showing a five-by-five grid of prices and volumes, with losses highlighted in red."></a><figcaption>Scenarios · Tap or click to enlarge</figcaption></figure>
+<details><summary>What stays fixed across the grid?</summary><p>Costs, fee rates, discount and overhead come from Pricing. The sheet doesn’t predict how price changes demand or account for supplier volume discounts. At $12 with 20 sales, the demo loses <strong>$112.92</strong>.</p></details>
 </section>
 <section id="pricing-decision" aria-labelledby="pricing-decision-title">
-<h2 id="pricing-decision-title">Pricing Decision Simulator: test a price change</h2>
-<p>Set the usual plan on Pricing. In the simulator, enter the new <strong>list price before discount</strong> in the blue cell F6. Both offers keep the usual discount, costs, fees and overhead unchanged. The projected monthly result and change initially assume the same number of units sold.</p>
-<p>Then read <strong>Sales needed to match current monthly profit</strong>. A minimum of 55 units means the new offer matches or beats the current result at 55 or more units under these assumptions. It is not the same as the number of units needed simply to break even. The sheet also shows the allowable decline or required growth relative to your original sales plan.</p>
-<h3>Worked examples: raise and lower the price</h3>
-<ul>
-<li><strong>$18 → $21:</strong> at 80 sales, monthly profit rises from $288.48 to <strong>$478.56</strong>, a change of <strong>+$190.08</strong>. At $21, 55 sales yields $291.51, so 55 is the first whole-unit volume that matches or beats the old plan. You can sell <strong>25 fewer units (31.25%)</strong> and still match or exceed it.</li>
-<li><strong>$18 → $15:</strong> at 80 sales, monthly profit falls to <strong>$98.40</strong>. You need <strong>150 sales</strong> to match the old result, or <strong>70 more units</strong> than originally planned. Ask whether that increase is realistic before cutting the price.</li>
-</ul>
-<p>If proposed unit contribution is zero or negative, adding volume does not help. Follow the workbook warning: matching the old result may be impossible, or it may only be possible up to a maximum volume. A zero minimum is not a recommendation.</p>
-<figure><a href="../../assets/profit-studio/decision.png"><img src="../../assets/profit-studio/decision.png" width="1959" height="1413" loading="lazy" decoding="async" alt="Pricing Decision Simulator comparing list prices of 18 and 21 dollars, projected profits of 288.48 and 478.56 dollars, and a 55-unit minimum under the higher price."></a><figcaption>Pricing Decision Simulator, from the actual worked example rendered in Calc. Click or tap the image to open it at full size.</figcaption></figure>
+<h2 id="pricing-decision-title">Should I raise my prices?</h2>
+<p class="tab-label">Workbook tab: Pricing Decision Simulator</p>
+<p>Check how many sales you can afford to lose at a higher price.</p>
+<p><strong>Enter:</strong> Set your usual plan on Pricing. Type the proposed list price before discount in the blue F6 cell.</p>
+<p><strong>You’ll see:</strong> Profit if sales stay the same, then the sales needed to match or beat your old monthly profit.</p>
+<div class="worked-result"><h3>What if you raise your price?</h3><p class="result-caption">Monthly profit at 80 sales</p><dl class="result-grid"><div><dt><span class="result-price">$18</span>Current price</dt><dd>$288.48</dd></div><div><dt><span class="result-price">$21</span>New price</dt><dd>$478.56</dd></div></dl><p class="result-gain"><strong>+$190.08</strong> per month at 80 sales</p>
+<p><strong>25 fewer sales:</strong> At $21, 55 sales would still beat the old profit. Costs, fees, discount and overhead stay the same.</p></div>
+<p><strong>Use the 55-sale number to decide.</strong> If you think you’d sell fewer than 55 at the new price, the old plan could earn more. If you’re thinking about a price cut instead, check how many extra sales you’d need before counting on the lower price.</p>
+<figure><a href="../../assets/profit-studio/decision.png"><img src="../../assets/profit-studio/decision.png" width="1959" height="1413" loading="lazy" decoding="async" alt="Pricing Decision Simulator comparing list prices of 18 and 21 dollars, projected profits of 288.48 and 478.56 dollars, and a 55-unit minimum under the higher price."></a><figcaption>Pricing Decision Simulator · Tap or click to enlarge</figcaption></figure>
+<details><summary>Why exactly 55 sales? What if I lower the price?</summary><p>At $21, 55 sales earns $291.51, while 54 earns about $284.03, below your old $288.48. That’s 25 fewer sales than 80, or 31.25%. Matching old profit is different from just covering costs.</p>
+<p>At $15 and 80 sales, monthly profit falls to <strong>$98.40</strong>. You’d need <strong>150 sales</strong> to match the old result, or 70 more than planned.</p>
+<p>If each extra sale leaves nothing or loses money after selling costs, selling more does not help. Follow the workbook warning: matching the old result may be impossible or only work up to a maximum volume. A zero minimum is not a recommendation.</p></details>
 </section>
 <section id="discount-safety" aria-labelledby="discount-safety-title">
-<h2 id="discount-safety-title">Discount Safety: test a sale before you announce it</h2>
-<p>In the blue F6 cell, enter the <strong>total discount off the current list price</strong>. If your usual discount is 10% and the proposed discount is 20%, enter <code>20%</code>. The 20% replaces the 10%; it does not stack on top. The monthly comparison holds costs, fees, overhead and planned volume fixed.</p>
-<ul>
-<li><strong>Operating break-even limit:</strong> the largest discount that covers both unit costs and overhead at the planned volume.</li>
-<li><strong>Target contribution margin limit:</strong> the largest discount that still reaches your unit contribution margin target before overhead.</li>
-</ul>
-<p>Use the lower limit if both goals matter. The limits round down to hundredths of a percentage point. A blank is not the same as 0%. It can mean the goal cannot be met, or the model lacks a required input. Contribution margin requires positive discounted selling revenue.</p>
-<h3>Worked example: 20% instead of 10%</h3>
-<p>With the $18 list price and 80 sales, a 20% total discount lowers monthly operating profit to <strong>$161.76</strong>, down <strong>$126.72</strong>. To match the old monthly result you need <strong>116 sales</strong>, or <strong>36 more</strong>. The demo caps are <strong>32.76%</strong> for operating break-even and <strong>4.08%</strong> for a 35% contribution margin. A 20% promo clears the first requirement but not the second.</p>
-<figure><a href="../../assets/profit-studio/discount.png"><img src="../../assets/profit-studio/discount.png" width="1604" height="1424" loading="lazy" decoding="async" alt="Discount Safety worksheet showing a 20 percent total discount, 161.76 dollars monthly profit, 116 total units to match the baseline, and its two discount caps."></a><figcaption>Discount Safety, from the actual worked example rendered in Calc. Click or tap the image to open it at full size.</figcaption></figure>
+<h2 id="discount-safety-title">How much can I safely discount?</h2>
+<p class="tab-label">Workbook tab: Discount Safety</p>
+<p>Check whether a sale will still leave you with enough profit.</p>
+<p><strong>Enter:</strong> The total discount in blue cell F6. Enter 20% for a 20% sale instead of your usual 10%; don’t add them together.</p>
+<p><strong>You’ll see:</strong> Profit at the same sales volume, the extra sales needed to earn your usual profit and two discount limits.</p>
+<div class="worked-result"><h3>Example: 20% off instead of 10%</h3><dl class="result-grid"><div><dt>Monthly profit at 80 sales</dt><dd>$161.76</dd></div><div><dt>Sales to match usual profit</dt><dd>116 units</dd></div></dl><p>That’s <strong>$126.72 less</strong> at 80 sales, or <strong>36 more sales</strong> needed to make it up.</p><p>The price stays at $18 before the discount. The 20% sale still covers monthly costs at 80 sales, but it does not meet the example’s 35% goal for how much you keep from each sale before monthly bills.</p></div>
+<p><strong>Pick the limit that matches your goal.</strong> If you just need to cover your costs, start with the break-even limit. If you also need to keep a certain share of each sale, check the second limit too. Staying under a limit doesn’t guarantee the extra orders will come in.</p>
+<figure><a href="../../assets/profit-studio/discount.png"><img src="../../assets/profit-studio/discount.png" width="1604" height="1424" loading="lazy" decoding="async" alt="Discount Safety worksheet showing a 20 percent total discount, 161.76 dollars monthly profit, 116 total units to match the baseline, and its two discount caps."></a><figcaption>Discount Safety · Tap or click to enlarge</figcaption></figure>
+<details><summary>What do the two discount limits mean?</summary><ul><li><strong>32.76%</strong> is the largest discount that covers both unit costs and overhead at the planned 80 sales.</li>
+<li><strong>4.08%</strong> is the largest discount that leaves 35% of the selling price after unit costs and selling fees, before overhead.</li></ul>
+<p>Use the lower limit if both goals matter. In the example at the same $18 list price, 20% covers costs but misses the 35% target. The limits round down to hundredths of a percentage point. A blank limit may mean an input is missing or the goal cannot be met. It is not the same as 0%. To show a margin percentage the workbook needs positive discounted item revenue.</p></details>
 </section>
 <section id="troubleshooting" aria-labelledby="troubleshooting-title">
-<h2 id="troubleshooting-title">Common mistakes and fixes</h2>
-<dl>
-<dt>My results are blank.</dt><dd>Check for an empty required input, a nonnumeric value, a negative cost or a fractional unit count. Sellable units per batch must be a positive whole number. Planned monthly units can be a whole number from zero upward. Use 0 for unused costs and rates.</dd>
-<dt>A percentage is rejected or the result looks off.</dt><dd>Enter 12% as a percentage rather than 12. On Discount Safety, enter the total promo discount. In a converted spreadsheet, if a number is interpreted as text, check whether it uses the correct decimal separator for your sheet locale.</dd>
-<dt>The target price or discount cap is blank.</dt><dd>Review the warning and check the target and fee assumptions first. If your fee rate plus contribution margin target is at least 100%, the model cannot quote a target price. Blank caps or volume thresholds can also indicate unavailable inputs or an unattainable goal.</dd>
-<dt>Monthly volume is zero.</dt><dd>With $120 overhead, zero sales means a $120 operating loss in the worked example. Overhead-inclusive break-even price and percentage changes relative to zero planned units cannot be calculated from that plan.</dd>
-<dt>A Catalog row is missing from totals.</dt><dd>Complete the product name or SKU and all eight numeric entries. Edit the blue input cells rather than calculated output cells.</dd>
-<dt>I changed a calculated cell by mistake.</dt><dd>Undo if you can. Otherwise, start from a fresh copy of the original workbook and move your input values over, not formula cells.</dd>
-</dl>
+<h2 id="troubleshooting-title">If something looks wrong</h2>
+<details><summary>Why is a result blank?</summary><p>Fill every blue input, use 0 for costs or rates that don’t apply, and check for text or negative costs. Use whole units: at least one per batch, zero or more per month. If the fee rate and target margin add up to 100% or more, the model can’t quote a target price.</p></details><details><summary>Why is my percentage or number rejected?</summary><p>Use 12% for a 12% rate. For a promotion, enter the new total discount. If a number is treated as text in Google Sheets, check the decimal separator for your sheet’s locale.</p></details><details><summary>What if I plan for zero sales?</summary><p>With zero sales and $120 overhead, the worked example loses $120. There is no overhead-inclusive break-even price for zero sales and no percentage change from a baseline of zero sales.</p></details><details><summary>What if I edited a calculated cell?</summary><p>Undo the edit, or start with a fresh workbook and copy over just your input values.</p></details>
 </section>
 <section id="compatibility" aria-labelledby="compatibility-title">
-<h2 id="compatibility-title">Compatibility and verification</h2>
-<p><strong>Microsoft Excel:</strong> open the extracted <code>.xlsx</code> in desktop Excel. This revision is designed for desktop Excel, but was not separately tested in native desktop Excel. The calculations in these examples were verified by recalculating the actual workbooks in LibreOffice Calc.</p>
-<p><strong>Google Sheets:</strong> on a computer, upload the extracted <code>.xlsx</code> to Google Drive, open it in Google Sheets, and use <strong>File → Save as Google Sheets</strong>. Work in the converted native copy, not directly in Office editing mode.</p>
-<p>For this workbook revision, checks after native Google Sheets conversion covered the price and discount decision outputs, all 25 scenario cells, Catalog totals, formula guards and selected cell formatting and validation rules through the Sheets API. Browser layout and interactive validation dialogs were not part of those checks. Office editing mode, mobile spreadsheet editors and Apple Numbers were not verified.</p>
-<p>All calculations are standard spreadsheet formulas. No macros, subscription, embedded AI service or visit to this site is required. Google Sheets requires access to Google’s service.</p>
+<h2 id="compatibility-title">Compatibility</h2>
+<p><strong>Excel:</strong> open the extracted <code>.xlsx</code> in desktop Excel. This revision was designed for desktop Excel but was not separately tested there.</p>
+<p><strong>Google Sheets:</strong> on a computer, upload the <code>.xlsx</code> to Drive, open it in Sheets and choose <strong>File → Save as Google Sheets</strong>. Edit the converted copy.</p>
+<p>The workbook can do its calculations without this website. The mobile check for this guide covers the website, not editing the workbook on a phone.</p>
+<details><summary>What was actually tested?</summary><p>The examples were verified by recalculating the actual workbooks in LibreOffice Calc. After native Google Sheets conversion, API checks covered the two decision tools, all 25 scenario cells, Catalog totals, formula checks for invalid inputs and selected formatting and validation rules. Browser layout, interactive validation dialogs, Office editing mode, mobile spreadsheet editors and Apple Numbers were not verified.</p><p>No macros, subscription, embedded AI service or visit to this site is needed to run the workbook. Google Sheets requires access to Google’s service.</p></details>
 </section>
 <section id="faq" aria-labelledby="faq-title">
 <h2 id="faq-title">FAQ</h2>
-<h3>Can I price digital or physical products?</h3>
-<p>Use whichever costs actually apply to the product. For example, enter 0 for physical shipping if you do not ship anything. The workbook does not import marketplace transactions or model buyer-paid shipping, VAT or sales tax as separate fields.</p>
-<h3>Is the monthly result my Etsy payout?</h3>
-<p>No. It is an operating estimate using the costs, rates, price, discounts and overhead you enter, before income tax. It is not a payout statement, a forecast, or a substitute for your own financial records.</p>
-<h3>Does changing USD to EUR convert the numbers?</h3>
-<p>No. The currency label does not apply exchange rates. Use one currency for every input and convert any expenses before entering them.</p>
-<h3>Can I use the workbook without the website?</h3>
-<p>Yes. The calculations, input labels, worked example and Start Here tab are all in the workbook. This website is free to read whether or not you buy anything.</p>
-<h3>How do I get help with a purchase?</h3>
-<p>Message Craftivolt through Etsy from your order. Share the tab name, the value that looks wrong and your spreadsheet app. Please leave business-sensitive information out of any screenshot.</p>
+<details><summary>Can I price digital and physical products?</summary><p>Yes. Use just the costs that apply, such as 0 for shipping a digital file. There’s no transaction import or separate fields for buyer-paid shipping, VAT or sales tax.</p></details><details><summary>Is monthly profit the amount Etsy pays me?</summary><p>No. It’s an estimate before income tax, based on the inputs you enter. It is not an Etsy payout, a demand forecast or a substitute for your financial records.</p></details><details><summary>Does changing the currency convert my costs?</summary><p>No. It changes the label only. Convert any expenses yourself and enter everything in one currency.</p></details><details><summary>Do I need to keep this website open?</summary><p>No. The workbook contains the calculations, help tab and worked example. The public guide is a separate reference, free to everyone.</p></details><details><summary>How do I get help with a purchase?</summary><p>Message Craftivolt through your Etsy order. Include the tab, the result that looks wrong and your spreadsheet app. Keep sensitive figures out of screenshots.</p></details>
 </section></article>
   </div>
 </div>
