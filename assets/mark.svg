@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 500 500">
+  <title>Craftivolt mark</title>
+  <rect width="500" height="500" rx="115" fill="#133436"/>
+  <path d="M296 141 A116 116 0 1 0 296 359" fill="none" stroke="#EAF1E9" stroke-width="46" stroke-linecap="round"/>
+  <path d="M317 156 245 264h49l-14 80 82-120h-52z" fill="#C5E99B"/>
+</svg>
