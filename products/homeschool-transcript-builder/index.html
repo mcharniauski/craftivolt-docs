@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#133436">
+  <title>Homeschool Transcript Builder | Craftivolt Docs</title>
+  <meta name="description" content="Enter Grades 9–12 courses once. Export a US Letter transcript by school year or subject.">
+  <link rel="canonical" href="https://mcharniauski.github.io/craftivolt-docs/products/homeschool-transcript-builder/">
+  <meta name="craftivolt-product" content="homeschool-transcript-builder">
+  <meta property="og:title" content="Homeschool Transcript Builder | Craftivolt Docs">
+  <meta property="og:description" content="Enter Grades 9–12 courses once. Export a US Letter transcript by school year or subject.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Craftivolt Documentation">
+  <link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="../../index.html" aria-label="Craftivolt documentation home">
+        <img src="../../assets/mark.svg" width="38" height="38" alt="">
+        <span>Craftivolt<span class="brand-tag">Docs</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="../../index.html">Home</a>
+        <a href="../../products/index.html" aria-current="page">Products</a>
+        <a href="../../support/index.html">Support &amp; FAQ</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap doc">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../../index.html">Home</a><span aria-hidden="true">/</span>
+    <a href="../../products/index.html">Products</a><span aria-hidden="true">/</span>
+    <span aria-current="page">Homeschool Transcript Builder</span>
+  </nav>
+  <header class="product-heading">
+    <div class="product-title-line">
+      <h1>Homeschool Transcript Builder</h1>
+      <p class="product-version">Google Sheets guide</p>
+    </div>
+    <p class="lead">Enter Grades 9–12 courses once. Export a US Letter transcript by school year or subject.</p>
+  </header>
+  <div class="doc-grid">
+    <nav class="toc desktop-toc" aria-label="On this page">
+      <strong>On this page</strong>
+      <ol><li><a href="#quick-start">Quick Start</a></li><li><a href="#enter-courses">How do I build the record?</a></li><li><a href="#check-totals">What are the GPA and credits?</a></li><li><a href="#pick-layout">Which transcript should I use?</a></li><li><a href="#export">How do I save the PDF?</a></li><li><a href="#faq">FAQ</a></li></ol>
+    </nav>
+    <article>
+<section id="quick-start" aria-labelledby="quick-start-title">
+  <h2 id="quick-start-title">Quick Start</h2>
+  <ol class="quick-steps">
+    <li><strong>Open your own copy.</strong> In your Etsy download, open <code style="white-space:nowrap">START-HERE.pdf</code>. Choose <strong>Demo</strong> to explore or <strong>Blank</strong> to start. Sign in to a free Google account and choose <strong>Make a copy</strong>.</li>
+    <li><strong>Enter your school record.</strong> Add the student and school details in <strong>Profile</strong>. In <strong>Courses</strong>, add each completed course once. Edit the green cells and leave the calculated columns alone.</li>
+    <li><strong>Review, then export.</strong> Open <strong>Review</strong>, fix any flagged entries, and use <strong>Open transcript…</strong> next to the layout you want. Export that tab as a US Letter PDF.</li>
+  </ol>
+</section>
+<details class="toc mobile-toc"><summary>On this page</summary><nav aria-label="On this page"><ol><li><a href="#quick-start">Quick Start</a></li><li><a href="#enter-courses">How do I build the record?</a></li><li><a href="#check-totals">What are the GPA and credits?</a></li><li><a href="#pick-layout">Which transcript should I use?</a></li><li><a href="#export">How do I save the PDF?</a></li><li><a href="#faq">FAQ</a></li></ol></nav></details>
+<section id="enter-courses" aria-labelledby="enter-courses-title">
+  <h2 id="enter-courses-title">How do I build the record?</h2>
+  <p class="tab-label">Profile · Courses</p>
+  <p><strong>Enter:</strong> The academic start year, grade level, subject, course name, final letter grade and credits. For a ninth-grade course taken in 2022–23, enter <strong>2022</strong> and <strong>9</strong>.</p>
+  <p><strong>You’ll see:</strong> A single course list that feeds both transcripts. A half-credit course goes in as <strong>0.50</strong>, not 50. Use one workbook per student.</p>
+  <details><summary>See where to enter courses</summary><figure><a href="../../assets/homeschool-transcript-builder/courses.jpg"><img src="../../assets/homeschool-transcript-builder/courses.jpg" width="1235" height="550" loading="lazy" decoding="async" alt="Courses tab in Google Sheets, with green editable columns for academic year, grade level, subject, course, final grade and credits."></a><figcaption>Real Courses tab with fictional Demo entries. Shown in a crop so the first rows are easier to read.</figcaption></figure></details>
+</section>
+<section id="check-totals" aria-labelledby="check-totals-title">
+  <h2 id="check-totals-title">What are the GPA and credits?</h2>
+  <p class="tab-label">Review · Courses</p>
+  <p><strong>Enter:</strong> A final grade and credit value for each course. If an entry is missing or invalid, use <strong>Issues to address</strong> on Review to find the row and fix it in Courses.</p>
+  <p><strong>You’ll see:</strong> Earned credits and cumulative GPA once, with the same totals in both transcript layouts.</p>
+  <div class="worked-result">
+    <h3>A worked example from the Demo</h3>
+    <dl class="result-grid">
+      <div><dt>Courses</dt><dd>28</dd></div>
+      <div><dt>Credits earned</dt><dd>23.00</dd></div>
+      <div><dt>Unweighted GPA</dt><dd>3.70</dd></div>
+    </dl>
+    <p>Changing the one-credit Algebra I grade from B to A raises the GPA to <strong>3.74</strong>. Credits earned stay at <strong>23.00</strong>.</p>
+  </div>
+  <figure><a href="../../assets/homeschool-transcript-builder/review.png"><img src="../../assets/homeschool-transcript-builder/review.png" width="1363" height="936" loading="lazy" decoding="async" alt="Review tab showing 28 courses, 23.00 credits earned and GPA 3.70. Both transcript layouts are ready to print on one page."></a><figcaption>Original Google Sheets screenshot, with fictional Demo data. Open the image to enlarge it.</figcaption></figure>
+  <details><summary>How are grades, GPA and credits calculated?</summary>
+    <p>The unweighted scale is A = 4, B = 3, C = 2, D = 1 and F = 0. GPA is total grade points divided by attempted graded credits. An F counts toward attempted credits and GPA, but earns no credit. Unsupported grades (such as P) are flagged and excluded from GPA until corrected; they are not treated as F. A partially completed record may show totals for the rows that can be counted, so check the print status before using those totals.</p>
+    <p>Subject numbers such as <strong>4.00</strong> next to Mathematics are credit subtotals, not separate GPAs.</p>
+  </details>
+</section>
+<section id="pick-layout" aria-labelledby="pick-layout-title">
+  <h2 id="pick-layout-title">Which transcript should I use?</h2>
+  <p class="tab-label">Review · By Year · By Subject</p>
+  <p><strong>Choose:</strong> <strong>By Year</strong> to show when the courses were taken, or <strong>By Subject</strong> to group them by academic area.</p>
+  <p><strong>You’ll see:</strong> One- or two-page layouts depending on course titles and grouping. Review checks each layout independently. In a tested 36-course record one layout fit <strong>1 page</strong> and the other needed <strong>2 pages</strong>.</p>
+  <details><summary>See both print statuses in the same workbook</summary><figure><a href="../../assets/homeschool-transcript-builder/review-mixed.jpg"><img src="../../assets/homeschool-transcript-builder/review-mixed.jpg" width="1040" height="493" loading="lazy" decoding="async" alt="Review marks Transcript by Year ready for one page and Transcript by Subject ready for two."></a><figcaption>Real Review tab from a capacity test with 36 fictional course records.</figcaption></figure></details>
+  <details><summary>What if my record is too long to print?</summary>
+    <p><strong>Courses</strong> has room for 100 entries, but not every set of 100 will fit on two printed pages. If Review shows <strong>Exceeds print capacity</strong>, the course records remain in the workbook. Try the other layout or shorten unnecessarily long course titles without changing their meaning. Do not send an incomplete preview as the final transcript.</p>
+  </details>
+</section>
+<section id="export" aria-labelledby="export-title">
+  <h2 id="export-title">How do I save the PDF?</h2>
+  <p class="tab-label">Review · Google Sheets PDF export</p>
+  <ol>
+    <li>On Review, choose <strong>Open transcript…</strong> for a layout marked ready.</li>
+    <li>In the transcript tab, choose <strong>File → Download → PDF</strong>. Set <strong>Current sheet</strong>, <strong>US Letter</strong>, <strong>Portrait</strong>, <strong>Fit to width</strong> and <strong>Normal margins</strong>.</li>
+    <li>Check that preview has the expected <strong>1 or 2 pages</strong> and that the totals are visible. Choose <strong>Export</strong>.</li>
+  </ol>
+  <details><summary>Why is my PDF showing extra pages?</summary><p>Confirm that you selected Current sheet rather than Workbook, and Fit to width rather than Normal (100%). The workbook cannot select print settings for you. Switch back to Review if you aren’t sure which transcript tab you should export.</p></details>
+</section>
+<section id="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">FAQ</h2>
+  <details><summary>Which apps and devices can I use?</summary><p>This template is built for Google Sheets and requires a free Google account to make an editable copy. Google Sheets in a desktop browser was used to test editing and US Letter PDF export. Use a desktop or laptop for setup and printing. Excel, mobile editing, A4 export and physical printer output have not been verified.</p></details>
+  <details><summary>Why does the template open as view-only?</summary><p>The shared original is view-only. Return to the Blank or Demo button in <code>START-HERE.pdf</code> from your order and choose <strong>Make a copy</strong> while signed in. Edit the copy in your own Drive.</p></details>
+  <details><summary>Can I use a weighted or plus/minus grading scale?</summary><p>No. The workbook calculates unweighted GPA from the five supported final grades: A, B, C, D and F. Check what scale your recipient expects before relying on the template.</p></details>
+  <details><summary>Will every school or college accept the transcript?</summary><p>This is a parent-prepared record, not a document issued by a school. Confirm grading, signatures and submission requirements with the institution receiving it.</p></details>
+  <details><summary>How do I get help without sharing student records?</summary><p>Message Craftivolt through your Etsy order. Include the tab name and the exact message you see, but leave out student names, birth dates, addresses and other identifying details. See <a href="../../support/index.html">Support &amp; FAQ</a>.</p></details>
+</section>
+</article>
+  </div>
+</div>
+
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span class="footer-brand">Craftivolt <span>Documentation</span></span>
+      <a href="../../support/index.html">Support &amp; FAQ</a>
+      <span>Free to read. No account needed.</span>
+    </div>
+  </footer>
+</body>
+</html>
